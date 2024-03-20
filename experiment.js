@@ -8,3 +8,8 @@ function handle_486(el) {
   if (!el) return;
   el.classList.toggle('active');
 }
+
+function handle_943(el) {
+  if (!el) return;
+  el.classList.toggle('active');
+}
