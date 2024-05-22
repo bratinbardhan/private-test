@@ -10,3 +10,6 @@
 
 ### Note 270
 - Reviewed concept and verified sample case.
+
+### Note 523
+- Reviewed concept and verified sample case.
