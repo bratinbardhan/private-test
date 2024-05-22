@@ -23,3 +23,8 @@ function handle_963(el) {
   if (!el) return;
   el.classList.toggle('active');
 }
+
+function handle_277(el) {
+  if (!el) return;
+  el.classList.toggle('active');
+}
