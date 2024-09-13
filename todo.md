@@ -16,3 +16,6 @@
 
 ### Note 846
 - Reviewed concept and verified sample case.
+
+### Note 566
+- Reviewed concept and verified sample case.
