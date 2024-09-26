@@ -2,3 +2,4 @@ note 142 (2024): checked logic and cleaned up output
 note 276 (2024): checked logic and cleaned up output
 note 809 (2024): checked logic and cleaned up output
 note 413 (2024): checked logic and cleaned up output
+note 570 (2024): checked logic and cleaned up output
