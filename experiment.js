@@ -43,3 +43,8 @@ function handle_424(el) {
   if (!el) return;
   el.classList.toggle('active');
 }
+
+function handle_731(el) {
+  if (!el) return;
+  el.classList.toggle('active');
+}
