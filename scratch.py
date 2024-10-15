@@ -13,3 +13,6 @@ def helper_354(nums):
 
 def helper_557(nums):
     return [x for x in nums if x % 4 == 0]
+
+def helper_618(nums):
+    return [x for x in nums if x % 4 == 0]
