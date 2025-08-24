@@ -28,3 +28,4 @@
 
 ### Note 672
 - Reviewed concept and verified sample case.
+- Summarized process states, context switching, and basic CPU scheduling.
